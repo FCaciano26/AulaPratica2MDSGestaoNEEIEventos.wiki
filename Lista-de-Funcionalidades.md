@@ -42,11 +42,10 @@ Ver também: [[Lista de Utilizadores]]
 |----|----------------|-----------|--------------|
 | Func. 13 | Criar torneio | Criar um torneio definindo jogo, formato, regras, número de vagas e horário. | Organizador de Torneios, Administrador |
 | Func. 14 | Editar ou cancelar torneio | Alterar os dados de um torneio ou cancelá-lo. | Organizador de Torneios, Administrador |
-| Func. 15 | Consultar torneios | Ver a lista de torneios, respetivas regras, horários e vagas disponíveis. | Todos |
-| Func. 16 | Criar e gerir equipa | Criar uma equipa, convidar ou remover membros, para torneios de equipas. | Participante UÉ, Participante Externo |
-| Func. 17 | Inscrever-se em torneio | Inscrever-se (ou inscrever a equipa) num torneio. Requer inscrição confirmada no evento. A inscrição fica pendente até à verificação de elegibilidade (Func. 31). | Participante UÉ, Participante Externo |
-| Func. 18 | Gerir inscrições no torneio | Aceitar, rejeitar ou remover inscrições de um torneio. | Organizador de Torneios |
-| Func. 19 | Gerar bracket e calendário | Gerar a estrutura do torneio (bracket/grupos) e o calendário dos jogos. | Organizador de Torneios |
+| Func. 15 | Criar e gerir equipa | Criar uma equipa, convidar ou remover membros, para torneios de equipas. | Participante UÉ, Participante Externo |
+| Func. 16 | Inscrever-se em torneio | Inscrever-se (ou inscrever a equipa) num torneio. Requer inscrição confirmada no evento. A inscrição fica pendente até à verificação de elegibilidade (Func. 31). | Participante UÉ, Participante Externo |
+| Func. 17 | Gerir inscrições no torneio | Aceitar, rejeitar ou remover inscrições de um torneio. | Organizador de Torneios |
+| Func. 18 | Gerar bracket e calendário | Gerar a estrutura do torneio (bracket/grupos) e o calendário dos jogos. | Organizador de Torneios |
 
 ---
 
@@ -54,14 +53,14 @@ Ver também: [[Lista de Utilizadores]]
 
 | ID | Funcionalidade | Descrição | Utilizadores |
 |----|----------------|-----------|--------------|
-| Func. 20 | Registar resultado | Inserir o resultado de um jogo quando este termina. | Árbitro, Organizador de Torneios |
-| Func. 21 | Consultar resultados em tempo real | Ver os resultados e o bracket atualizados durante o torneio. | Todos |
-| Func. 22 | Consultar resultados finais | Ver a classificação final e os resultados de torneios já terminados. | Todos |
-| Func. 23 | Editar/corrigir resultado | Alterar um resultado já registado, com justificação obrigatória (erro de registo, contestação aceite, desclassificação). Só é permitido enquanto o jogo seguinte não tiver começado; depois disso, apenas o Administrador pode alterar. | Organizador de Torneios, Administrador |
-| Func. 24 | Atualizar bracket automaticamente | Após uma correção, o sistema recalcula quem avança e atualiza as fases seguintes do torneio. | Organizador de Torneios, Administrador |
-| Func. 25 | Consultar histórico de alterações | Ver todas as alterações feitas a um resultado: valor anterior, valor novo, quem alterou, quando e porquê. | Organizador de Torneios, Administrador |
-| Func. 26 | Contestar resultado | Submeter um pedido de revisão de um resultado, com justificação, dentro de um prazo definido após o fim do jogo. | Participante UÉ, Participante Externo |
-| Func. 27 | Analisar contestação | Aceitar ou rejeitar um pedido de revisão. Se aceite, leva à correção do resultado (Func. 23). | Organizador de Torneios, Administrador |
+| Func. 19 | Registar resultado | Inserir o resultado de um jogo quando este termina. | Árbitro, Organizador de Torneios |
+| Func. 20 | Consultar resultados em tempo real | Ver os resultados e o bracket atualizados durante o torneio. | Todos |
+| Func. 21 | Consultar resultados finais | Ver a classificação final e os resultados de torneios já terminados. | Todos |
+| Func. 22 | Editar/corrigir resultado | Alterar um resultado já registado, com justificação obrigatória (erro de registo, contestação aceite, desclassificação). Só é permitido enquanto o jogo seguinte não tiver começado; depois disso, apenas o Administrador pode alterar. | Organizador de Torneios, Administrador |
+| Func. 23 | Atualizar bracket automaticamente | Após uma correção, o sistema recalcula quem avança e atualiza as fases seguintes do torneio. | Organizador de Torneios, Administrador |
+| Func. 24 | Consultar histórico de alterações | Ver todas as alterações feitas a um resultado: valor anterior, valor novo, quem alterou, quando e porquê. | Organizador de Torneios, Administrador |
+| Func. 25 | Contestar resultado | Submeter um pedido de revisão de um resultado, com justificação, dentro de um prazo definido após o fim do jogo. | Participante UÉ, Participante Externo |
+| Func. 26 | Analisar contestação | Aceitar ou rejeitar um pedido de revisão. Se aceite, leva à correção do resultado (Func. 23). | Organizador de Torneios, Administrador |
 
 ---
 
@@ -69,7 +68,7 @@ Ver também: [[Lista de Utilizadores]]
 
 | ID | Funcionalidade | Descrição | Utilizadores |
 |----|----------------|-----------|--------------|
-| Func. 28 | Receber notificações | Receber avisos sobre a inscrição, o início dos jogos, alterações a resultados e decisões de elegibilidade ou sanções que afetem o participante ou a sua equipa. | Participante UÉ, Participante Externo |
+| Func. 27 | Receber notificações | Receber avisos sobre a inscrição, o início dos jogos, alterações a resultados e decisões de elegibilidade ou sanções que afetem o participante ou a sua equipa. | Participante UÉ, Participante Externo |
 
 ---
 
@@ -77,11 +76,11 @@ Ver também: [[Lista de Utilizadores]]
 
 | ID | Funcionalidade | Descrição | Utilizadores |
 |----|----------------|-----------|--------------|
-| Func. 29 | Definir requisitos mínimos | Definir os requisitos para participar num torneio (ex.: conta de jogo válida, idade mínima, software anti-cheat obrigatório, aceitação do regulamento). | Organizador de Torneios, Administrador, Consultor de Fair Play |
-| Func. 30 | Aceitar regulamento de fair play | Ao inscrever-se num torneio, o participante aceita o regulamento e declara que não utiliza batota. | Participante UÉ, Participante Externo |
-| Func. 31 | Verificar elegibilidade | Confirmar se o participante cumpre os requisitos mínimos antes de a inscrição no torneio ser aprovada (ex.: verificar historial de banimentos por batota). | Consultor de Fair Play |
-| Func. 32 | Reportar suspeita de batota | Denunciar um jogador ou equipa suspeita de usar hacks ou outro tipo de batota, com descrição e provas (ex.: capturas de ecrã, vídeo). | Participante UÉ, Participante Externo, Árbitro |
-| Func. 33 | Investigar denúncia | Analisar uma denúncia de batota e as provas associadas, e registar a conclusão. | Consultor de Fair Play |
-| Func. 34 | Aplicar sanção | Aplicar uma sanção a um participante ou equipa (advertência, desclassificação do torneio ou banimento do evento). Uma desclassificação leva à correção dos resultados (Func. 23). | Consultor de Fair Play, Organizador de Torneios, Administrador |
-| Func. 35 | Consultar histórico de sanções | Ver as sanções aplicadas, a quem, por quem, quando e porquê. | Consultor de Fair Play, Organizador de Torneios, Administrador |
-| Func. 36 | Consultar estado de elegibilidade | Ver se a inscrição no torneio está pendente de verificação, aprovada ou recusada, e o respetivo motivo. | Participante UÉ, Participante Externo |
+| Func. 28 | Definir requisitos mínimos | Definir os requisitos para participar num torneio (ex.: conta de jogo válida, idade mínima, software anti-cheat obrigatório, aceitação do regulamento). | Organizador de Torneios, Administrador, Consultor de Fair Play |
+| Func. 29 | Aceitar regulamento de fair play | Ao inscrever-se num torneio, o participante aceita o regulamento e declara que não utiliza batota. | Participante UÉ, Participante Externo |
+| Func. 30 | Verificar elegibilidade | Confirmar se o participante cumpre os requisitos mínimos antes de a inscrição no torneio ser aprovada (ex.: verificar historial de banimentos por batota). | Consultor de Fair Play |
+| Func. 31 | Reportar suspeita de batota | Denunciar um jogador ou equipa suspeita de usar hacks ou outro tipo de batota, com descrição e provas (ex.: capturas de ecrã, vídeo). | Participante UÉ, Participante Externo, Árbitro |
+| Func. 32 | Investigar denúncia | Analisar uma denúncia de batota e as provas associadas, e registar a conclusão. | Consultor de Fair Play |
+| Func. 33 | Aplicar sanção | Aplicar uma sanção a um participante ou equipa (advertência, desclassificação do torneio ou banimento do evento). Uma desclassificação leva à correção dos resultados (Func. 23). | Consultor de Fair Play, Organizador de Torneios, Administrador |
+| Func. 34 | Consultar histórico de sanções | Ver as sanções aplicadas, a quem, por quem, quando e porquê. | Consultor de Fair Play, Organizador de Torneios, Administrador |
+| Func. 35 | Consultar estado de elegibilidade | Ver se a inscrição no torneio está pendente de verificação, aprovada ou recusada, e o respetivo motivo. | Participante UÉ, Participante Externo |
