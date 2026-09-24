@@ -1,10 +1,8 @@
 # 1. Tipos de Utilizadores
 
-O sistema da LAN Party possui diferentes tipos de utilizadores, definidos de acordo com o nível de acesso e com as responsabilidades de cada utilizador.
+O sistema da LAN Party possui diferentes tipos de utilizadores, os utilizadores encontram-se divididos entre utilizadores **não autenticados**, representados pelo Visitante, e utilizadores **autenticados**, que possuem uma conta e um papel associado.
 
-Os utilizadores encontram-se divididos entre utilizadores **não autenticados**, representados pelo Visitante, e utilizadores **autenticados**, que possuem uma conta e um papel associado.
-
-Os participantes encontram-se divididos em **Participante UÉ** e **Participante Externo**, uma vez que existem diferenças entre ambos relativamente à sua relação com a Universidade de Évora e ao processo de pagamento da inscrição no evento.
+Os participantes encontram-se divididos em **Participante UÉ** e **Participante Externo**, uma vez que existem diferenças entre ambos relativamente à relação com a Universidade de Évora e ao processo de pagamento da inscrição no evento.
 
 ---
 
