@@ -232,7 +232,7 @@ Apesar de ambos poderem participar na LAN Party e nos torneios, existem algumas 
 | Identificação por email institucional | Sim | Não |
 | Pode inscrever-se na LAN Party | Sim | Sim |
 | Pode inscrever-se em torneios | Sim | Sim |
-| Pode criar/gerir equipas | Sim, quando aplicável | Sim, quando aplicável |
+| Pode criar/gerir equipas | Não | Não |
 | Pode consultar torneios | Sim | Sim |
 | Pode consultar rankings | Sim | Sim |
 | Pode consultar resultados | Sim | Sim |
