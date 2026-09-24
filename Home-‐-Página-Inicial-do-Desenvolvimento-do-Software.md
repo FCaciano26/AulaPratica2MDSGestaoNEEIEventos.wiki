@@ -1,6 +1,7 @@
 Welcome to the AulaPratica2MDSGestaoNEEIEventos wiki!
 Este é Wiki sobre o problema proposto na Aula Prática 2 de Metodologias de Desenvolvimento de Software. 
 O problema é um pedido do Cliente NEEI. As próximas páginas terão tudo acerca desde pedido.
+
 O Problema:
 
 "O NEEI está a organizar uma LAN Party para o ano de 2026. São previstas cerca de 5000 inscrições.
