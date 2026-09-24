@@ -135,15 +135,54 @@ Dentro da organização existem diferentes funções, cada uma com permissões e
 
 A estrutura definida é:
 
-```text
-Organização
-│
-├── Administrador
-│
-└── Responsável do Torneio
-    │
-    ├── Equipa de Arbitragem
-    │   └── Responsável de Arbitragem
-    │
-    └── Equipa Financeira
-        └── Responsável Financeiro
+                                      ┌──────────────────────────────┐
+                                      │      ADMINISTRADOR           │
+                                      │                              │
+                                      │ Utilizador com permissões    │
+                                      │ administrativas globais     │
+                                      │ do sistema.                  │
+                                      └──────────────┬───────────────┘
+                                                     │
+                         ┌───────────────────────────┼───────────────────────────┐
+                         │                           │                           │
+                         ▼                           ▼                           ▼
+              ┌─────────────────────┐    ┌─────────────────────┐    ┌─────────────────────┐
+              │ GESTÃO DE           │    │ GESTÃO DE           │    │ CONFIGURAÇÃO E      │
+              │ UTILIZADORES        │    │ PERMISSÕES          │    │ SUPERVISÃO          │
+              └──────────┬──────────┘    └──────────┬──────────┘    └──────────┬──────────┘
+                         │                           │                           │
+             ┌───────────┼───────────┐      ┌───────┼────────┐       ┌──────────┼──────────┐
+             │           │           │      │       │        │       │          │          │
+             ▼           ▼           ▼      ▼       ▼        ▼       ▼          ▼          ▼
+          Criar       Editar      Bloquear  Atribuir  Alterar  Remover  Configurar  Supervisionar  Intervir
+          contas      contas      contas    papéis    acessos  acessos  evento      sistema      em operações
+                                                                                                  administrativas
+                                                     │
+                                                     ▼
+                                    ┌────────────────────────────────┐
+                                    │      PAPÉIS DISPONÍVEIS        │
+                                    └───────────────┬────────────────┘
+                                                    │
+                 ┌──────────────────────────────────┼──────────────────────────────────┐
+                 │                                  │                                  │
+                 ▼                                  ▼                                  ▼
+       ┌──────────────────┐               ┌──────────────────┐               ┌──────────────────┐
+       │ RESPONSÁVEL      │               │ RESPONSÁVEL      │               │ RESPONSÁVEL      │
+       │ DO TORNEIO       │               │ DE ARBITRAGEM    │               │ FINANCEIRO       │
+       ├──────────────────┤               ├──────────────────┤               ├──────────────────┤
+       │ • Criar torneios │               │ • Gerir jogos    │               │ • Gerir          │
+       │ • Editar torneios│               │ • Registar       │               │   pagamentos     │
+       │ • Gerir inscritos│               │   resultados     │               │ • Reembolsos     │
+       │ • Gerir equipas  │               │ • Acompanhar     │               │ • Consultar      │
+       │ • Gerir bracket  │               │   partidas       │               │   relatórios     │
+       └──────────────────┘               └──────────────────┘               └──────────────────┘
+                                                   
+                                                   
+                                      ┌──────────────────────────────┐
+                                      │      PRINCÍPIO DE ACESSO     │
+                                      ├──────────────────────────────┤
+                                      │ Cada utilizador possui apenas│
+                                      │ as permissões correspondentes│
+                                      │ ao papel que lhe foi atribuído│
+                                      │ pelo Administrador.           │
+                                      └──────────────────────────────┘
