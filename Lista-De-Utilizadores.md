@@ -1,5 +1,3 @@
-# Lista de Utilizadores
-
 # 1. Tipos de Utilizadores
 
 ## U1 — Visitante
