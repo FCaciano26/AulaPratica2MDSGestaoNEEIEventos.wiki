@@ -1,20 +1,6 @@
 # Lista de Utilizadores
 
-## 1. Introdução
-
-O sistema desenvolvido para a LAN Party do NEEI destina-se à gestão de um evento com capacidade prevista para cerca de 5000 participantes.
-
-Os utilizadores do sistema encontram-se divididos em diferentes tipos, de acordo com o seu papel no evento e com as permissões que lhes são atribuídas.
-
-A estrutura de utilizadores encontra-se dividida em três grupos principais:
-
-- **Visitante** — utilizador que não está autenticado no sistema;
-- **Participantes** — utilizadores que participam na LAN Party, podendo ser internos ou externos à Universidade de Évora;
-- **Organização** — utilizadores responsáveis pela administração e gestão do evento.
-
----
-
-# 2. Tipos de Utilizadores
+# 1. Tipos de Utilizadores
 
 ## U1 — Visitante
 
