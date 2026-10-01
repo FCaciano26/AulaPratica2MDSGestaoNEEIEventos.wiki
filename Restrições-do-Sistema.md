@@ -107,8 +107,7 @@ Restrições relacionadas com o comportamento, desempenho, fiabilidade e seguran
 **Restrição:** Toda a informação trocada com o sistema deve estar protegida.
 
 - Toda a comunicação entre os utilizadores e o sistema deve ser feita por ligação segura (HTTPS).
-- O sistema deve estar protegido contra os ataques mais comuns a aplicações web (ex.: injeção de SQL, XSS), seguindo as recomendações do OWASP Top 10.
-
+- O sistema deve estar protegido contra os ataques mais comuns a aplicações web (ex.: injeção de SQL, XSS).
 ### 1.4.4. Auditoria
 
 **Restrição:** As operações relevantes realizadas no sistema devem ser rastreáveis.
@@ -160,7 +159,7 @@ Restrições resultantes de fatores externos ao sistema, nomeadamente legais, re
 **Restrição:** O sistema deve respeitar as normas aplicáveis aos serviços externos que utiliza.
 
 - Os pagamentos devem ser processados por um prestador de pagamentos externo e certificado.
-- O sistema não pode processar nem guardar dados de cartões bancários (norma PCI DSS).
+- O sistema não pode processar nem guardar dados de cartões bancários, caso venham a ser utilizados.
 
 ## 3.2. Ethical Requirements (Éticos)
 
@@ -179,8 +178,6 @@ Restrições resultantes de fatores externos ao sistema, nomeadamente legais, re
 - O utilizador deve dar consentimento explícito para o tratamento dos seus dados pessoais.
 - Só devem ser recolhidos os dados pessoais estritamente necessários.
 - O utilizador deve poder consultar, corrigir e pedir a eliminação dos seus dados.
-- Os dados pessoais devem ser eliminados ou anonimizados após um prazo definido depois do fim do evento.
-- Os dados devem ser alojados em servidores localizados na União Europeia.
 - O registo de utilizadores menores de idade deve respeitar a legislação portuguesa sobre o consentimento dos encarregados de educação.
 
 ### 3.3.2. Legislação Fiscal
