@@ -1,12 +1,16 @@
 # Restrições do Sistema
 
+Esta página identifica as restrições a que o sistema de gestão da LAN Party NEEI 2026 está sujeito. Estas restrições têm como base o pedido do cliente e a análise realizada sobre os utilizadores e funcionalidades do sistema.
+
+---
+
 ## 1. Capacidade e Desempenho
 
 **1.** "O sistema deve suportar o volume de inscrições previsto para o evento, cerca de 5000 participantes."
 
-- **1.1.** O sistema deve suportar pelo menos um número de contas superior a 5000 contas e inscrições, garantindo uma margem acima das 5000 previstas.
-- **1.2.** O sistema deve suportar picos de utilizadores em simultâneo, nomeadamente na abertura das inscrições, sem falhas nem perda de dados.
-- **1.3.** Quando as vagas do evento ou de um torneio esgotarem, o sistema não deve aceitar mais inscrições, mesmo que vários pedidos cheguem ao mesmo tempo.
+- **1.1.** O sistema deve suportar cerca de 5000 inscrições.
+- **1.2.** O sistema deve permitir gerir o volume de inscrições previsto para o evento.
+- **1.3.** O sistema não deve aceitar inscrições para além das vagas disponíveis.
 
 ---
 
@@ -14,94 +18,98 @@
 
 **2.** "Os resultados de cada torneio devem poder ser consultados em tempo real e após o fim de cada torneio."
 
-- **2.1.** Um resultado registado deve ficar visível para todos os utilizadores em menos de 5 segundos.
-- **2.2.** O bracket e a classificação devem ser atualizados automaticamente, sem o utilizador ter de recarregar a página.
-- **2.3.** Os resultados de torneios terminados devem continuar disponíveis para consulta após o termino do torneio.
+- **2.1.** Os resultados dos torneios devem poder ser consultados pelos utilizadores autorizados.
+- **2.2.** Os resultados devem estar disponíveis em tempo real.
+- **2.3.** Os resultados devem continuar disponíveis após o término de cada torneio.
+- **2.4.** As classificações e resultados devem ser atualizados de acordo com os resultados registados.
 
 ---
 
 ## 3. Disponibilidade e Fiabilidade
 
-**3.** "O sistema deve estar sempre disponível durante o período de inscrições e durante o evento."
+**3.** "O sistema deve estar disponível para suportar a gestão das inscrições e dos torneios durante o funcionamento da LAN Party."
 
-- **3.1.** Manutenções planeadas só podem ser feitas fora do período do evento e com aviso prévio aos utilizadores.
-- **3.2.** Devem ser feitas cópias de segurança dos dados diariamente e, durante o evento, de hora a hora.
-- **3.3.** O check-in deve continuar a funcionar mesmo com falhas temporárias de ligação à internet no local, sincronizando os dados quando a ligação for restabelecida.
+- **3.1.** O sistema deve permitir a consulta dos resultados durante o evento.
+- **3.2.** Os dados das inscrições e dos torneios devem ser mantidos de forma consistente.
+- **3.3.** O sistema não deve perder os dados das inscrições ou dos resultados durante a utilização normal.
 
 ---
 
 ## 4. Pagamentos
 
-**4.** "Os participantes externos à Universidade devem pagar a inscrição de forma segura."
+**4.** "O sistema deve permitir o tratamento de possíveis pagamentos associados às inscrições de pessoas externas à Universidade."
 
-- **4.1.** Os pagamentos devem ser feitos através de uma plataforma de pagamentos externa e certificada (ex.: MB Way, Multibanco, cartão bancário).
-- **4.2.** O sistema não deve guardar dados de cartões bancários.
-- **4.3.** A inscrição de um participante externo só fica confirmada após a confirmação do pagamento pela plataforma de pagamentos.
-- **4.4.** Deve ser emitido um comprovativo de pagamento, em conformidade com a legislação fiscal portuguesa.
-- **4.5.** Todos os pagamentos e reembolsos devem ficar registados e poder ser consultados pelo Responsável Financeiro.
+- **4.1.** O sistema deve permitir o pagamento associado à inscrição dos Participantes Externos.
+- **4.2.** A inscrição de um Participante Externo deve ficar associada ao respetivo estado de pagamento.
+- **4.3.** A confirmação do pagamento deve ser considerada no processo de confirmação da inscrição.
+- **4.4.** Os pagamentos devem poder ser consultados pelos utilizadores da organização com permissões adequadas.
 
 ---
 
 ## 5. Segurança e Controlo de Acessos
 
-**5.** "Cada utilizador só deve poder aceder às funcionalidades que lhe dizem respeito."
+**5.** "Cada utilizador só deve poder aceder às funcionalidades que lhe correspondem."
 
-- **5.1.** O acesso a cada funcionalidade deve ser restringido de acordo com o tipo de utilizador definido na [[Lista de Funcionalidades]].
-- **5.2.** As palavras-passe devem ser guardadas de forma cifrada (hash) e nunca em texto simples.
-- **5.3.** Toda a comunicação entre o utilizador e o sistema deve ser feita por ligação segura (HTTPS).
-- **5.4.** Os participantes UÉ devem ser validados através do email institucional da Universidade de Évora.
-- **5.5.** Todas as alterações a resultados e todas as sanções aplicadas devem ficar registadas num histórico que não pode ser editado nem apagado.
+- **5.1.** O acesso às funcionalidades deve ser restringido de acordo com o tipo de utilizador definido na [[Lista de Utilizadores]] e na [[Lista de Funcionalidades]].
+- **5.2.** Um Visitante não pode aceder às funcionalidades reservadas aos participantes ou à organização.
+- **5.3.** Um Participante não pode gerir outros utilizadores, permissões, torneios, resultados ou pagamentos de outros participantes.
+- **5.4.** As funcionalidades de gestão devem estar disponíveis apenas aos utilizadores da organização com as permissões adequadas.
+- **5.5.** Um utilizador não pode executar operações para as quais não possui permissões.
 
 ---
 
-## 6. Proteção de Dados Pessoais
+## 6. Proteção dos Dados dos Utilizadores
 
-**6.** "O sistema deve proteger os dados pessoais dos participantes, de acordo com a lei."
+**6.** "O acesso aos dados dos utilizadores deve estar limitado às permissões atribuídas."
 
-- **6.1.** O sistema deve cumprir o Regulamento Geral sobre a Proteção de Dados (RGPD).
-- **6.2.** Na inscrição, o utilizador deve dar consentimento explícito para o tratamento dos seus dados pessoais.
-- **6.3.** Só devem ser recolhidos os dados pessoais estritamente necessários ao funcionamento do evento.
-- **6.4.** O utilizador deve poder consultar, corrigir e pedir a eliminação dos seus dados pessoais.
-- **6.5.** Os dados pessoais devem ser eliminados ou anonimizados após um prazo definido depois do fim do evento.
-- **6.6.** Participantes menores de idade devem apresentar autorização do encarregado de educação para se inscreverem.
+- **6.1.** Os participantes devem poder consultar os seus próprios dados.
+- **6.2.** Um participante não pode consultar os dados privados de outros participantes.
+- **6.3.** Um participante não pode alterar os dados de outros participantes.
+- **6.4.** Os utilizadores da organização apenas devem aceder aos dados necessários às funções que lhes foram atribuídas.
 
 ---
 
 ## 7. Plataforma e Compatibilidade
 
-**7.** "O sistema deve poder ser usado a partir de computadores e telemóveis."
+**7.** "O sistema deve permitir aos utilizadores aceder às funcionalidades necessárias à gestão da LAN Party e dos torneios."
 
-- **7.1.** O sistema deve ser uma aplicação web compatível com as versões recentes dos principais browsers (Chrome, Firefox, Safari e Edge).
-- **7.2.** A interface deve adaptar-se a ecrãs de telemóvel, permitindo consultar resultados no local do evento.
-- **7.3.** O sistema deve estar disponível em português, podendo ter também uma versão em inglês para participantes estrangeiros.
-
----
-
-## 8. Usabilidade e Acessibilidade
-
-**8.** "O sistema deve ser fácil de utilizar por qualquer participante."
-
-- **8.1.** Um novo utilizador deve conseguir concluir a inscrição no evento em menos de 5 minutos.
-- **8.2.** A interface deve seguir as diretrizes de acessibilidade WCAG 2.1, nível AA.
-- **8.3.** As mensagens de erro devem ser claras e indicar ao utilizador como resolver o problema.
+- **7.1.** O sistema deve disponibilizar as funcionalidades necessárias à gestão das inscrições.
+- **7.2.** O sistema deve permitir a consulta dos torneios e respetivos resultados.
+- **7.3.** O sistema deve permitir a consulta dos resultados durante e após os torneios.
 
 ---
 
-## 9. Integridade e Fair Play
+## 8. Usabilidade
 
-**9.** "Apenas participantes que cumpram as regras devem poder competir nos torneios."
+**8.** "O sistema deve permitir aos utilizadores realizar as operações necessárias à sua participação na LAN Party."
 
-- **9.1.** A inscrição num torneio só pode ser aprovada depois da verificação de elegibilidade pelo Consultor de Fair Play.
-- **9.2.** Um participante com uma sanção ativa (ex.: banimento) não se pode inscrever em novos torneios enquanto a sanção estiver em vigor.
-- **9.3.** Uma desclassificação deve levar obrigatoriamente à correção dos resultados e à atualização do bracket.
+- **8.1.** Os participantes devem conseguir realizar a sua inscrição através do sistema.
+- **8.2.** Os participantes devem conseguir consultar a informação relativa aos torneios.
+- **8.3.** Os participantes devem conseguir consultar os resultados dos torneios.
+- **8.4.** As mensagens apresentadas pelo sistema devem permitir ao utilizador compreender o resultado das operações realizadas.
+
+---
+
+## 9. Integridade dos Torneios
+
+**9.** "A participação nos torneios e a gestão dos resultados devem respeitar as regras definidas para o evento."
+
+- **9.1.** Apenas participantes com uma inscrição válida podem participar nos torneios.
+- **9.2.** Os participantes apenas podem inscrever-se nos torneios disponibilizados pelo sistema.
+- **9.3.** Os participantes não podem registar ou alterar resultados.
+- **9.4.** O registo e alteração dos resultados deve estar limitado aos utilizadores da organização com as permissões adequadas.
+- **9.5.** Os participantes devem poder contestar resultados de acordo com as condições definidas pelo sistema.
 
 ---
 
 ## 10. Restrições Organizacionais
 
-**10.** "O sistema deve estar pronto a tempo do evento e dentro dos recursos do NEEI."
+**10.** "O sistema deve respeitar a organização e os diferentes papéis definidos para a gestão da LAN Party."
 
-- **10.1.** O sistema deve estar em funcionamento antes da abertura das inscrições, numa data a acordar com o cliente.
-- **10.2.** O desenvolvimento deve respeitar o orçamento acordado com o NEEI.
-- **10.3.** O alojamento e a manutenção do sistema devem ser compatíveis com os recursos disponíveis do NEEI.
-- **10.4.** O código-fonte e a documentação devem ser entregues ao NEEI, para permitir a manutenção futura do sistema.
+- **10.1.** A organização deve possuir diferentes funções e permissões.
+- **10.2.** A gestão de utilizadores deve estar limitada aos responsáveis autorizados.
+- **10.3.** A gestão de permissões deve estar limitada aos responsáveis autorizados.
+- **10.4.** A gestão de torneios deve estar limitada aos responsáveis autorizados.
+- **10.5.** A gestão de pagamentos deve estar limitada aos responsáveis autorizados.
+- **10.6.** A gestão de resultados deve estar limitada aos responsáveis autorizados.
+- **10.7.** A configuração e supervisão do evento deve estar limitada aos responsáveis autorizados.
