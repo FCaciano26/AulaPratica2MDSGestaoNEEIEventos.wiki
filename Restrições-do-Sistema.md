@@ -1,204 +1,190 @@
 # Restrições do Sistema
 
-Esta página documenta as restrições tecnológicas, operacionais e de negócio identificadas para o sistema de gestão da LAN Party NEEI 2026.
+Estas restrições têm como base o pedido do cliente e a análise dos utilizadores e das funcionalidades, e servem de base à identificação dos Requisitos Não Funcionais (RNF).
 
-As restrições têm como base o pedido do cliente, a análise dos utilizadores e das funcionalidades do sistema e servem de base à identificação dos Requisitos Não Funcionais (RNF).
-
-As restrições são organizadas de acordo com a seguinte taxonomia de Requisitos Não Funcionais:
-- **Product Requirements (Requisitos de Produto)**
-- **Organizational Requirements (Requisitos Organizacionais)**
-- **External Requirements (Requisitos Externos)**
-
-
-<img width="938" height="595" alt="Classificação dos Requisitos Não Funcionais" src="https://github.com/user-attachments/assets/47435948-9546-4eb7-a1ab-4091ee55906d" />
+---
 
 # 1. Product Requirements (Requisitos de Produto)
 
-Restrições relacionadas com o comportamento, desempenho, fiabilidade, segurança e características intrínsecas do software.
+Restrições relacionadas com o comportamento, desempenho, fiabilidade e segurança do software como um todo.
 
-## 1.1. Efficiency Requirements (Eficiência)
+## 1.1. Usability Requirements (Usabilidade)
 
-### 1.1.1. Volume de Utilizadores
+### 1.1.1. Facilidade de Utilização
 
-**Restrição:** O sistema deve suportar o volume de inscrições previsto para a LAN Party.
+**Restrição:** O sistema deve poder ser utilizado por qualquer pessoa, sem formação prévia.
 
-- O sistema deve suportar cerca de **5000 inscrições** no evento.
-- A arquitetura do sistema e a base de dados devem permitir a gestão simultânea das inscrições e dos acessos dos diferentes tipos de utilizadores.
-- O sistema deve impedir que sejam aceites inscrições para além das vagas disponíveis.
-- Quando várias inscrições forem submetidas simultaneamente, o sistema deve garantir a consistência dos dados e evitar inscrições duplicadas ou acima do limite definido.
+- A interface deve ser consistente em todas as páginas (navegação, botões, cores e mensagens).
+- Um novo utilizador deve conseguir realizar as tarefas mais comuns sem ajuda e sem formação prévia.
+- As mensagens de erro devem ser claras e indicar ao utilizador como resolver o problema.
+- O sistema deve estar disponível em português, podendo ter também uma versão em inglês.
 
-### 1.1.2. Sincronização em Tempo Real
+### 1.1.2. Acessibilidade
 
-**Restrição:** Os resultados dos torneios devem estar disponíveis em tempo real.
+**Restrição:** O sistema deve ser acessível a pessoas com necessidades especiais.
 
-- Os resultados dos jogos devem poder ser consultados pelos utilizadores autorizados.
-- A atualização dos resultados deve ser refletida no sistema sem atrasos que impeçam a consulta em tempo real.
-- As classificações e fases dos torneios devem ser atualizadas de acordo com os resultados registados.
-- O sistema deve permitir a consulta dos resultados após o término de cada torneio.
-- A implementação pode recorrer a mecanismos de atualização automática ou comunicação em tempo real, quando necessário.
+- Todo o sistema deve permitir a fácil navegação e intuição de como o usar, independente das necessidades especiais de cada utilizador.
+- Os elementos visuais devem ter contraste suficiente e as imagens devem ter texto alternativo.
 
 ---
 
-## 1.2. Dependability Requirements (Fiabilidade)
+## 1.2. Efficiency Requirements (Eficiência)
 
-### 1.2.1. Integridade dos Dados
+### 1.2.1. Performance Requirements (Desempenho)
 
-**Restrição:** Os dados das inscrições, torneios, pagamentos e resultados devem manter-se consistentes.
+**Restrição:** O sistema deve responder rapidamente em todas as operações.
 
-- O sistema não deve perder dados durante as operações normais.
-- As alterações aos dados devem respeitar as permissões atribuídas ao utilizador.
-- Os resultados dos jogos devem manter a sua integridade durante o decorrer dos torneios.
-- As alterações que possam afetar classificações ou fases seguintes devem ser refletidas nas informações dependentes.
+- As páginas devem carregar em menos de 3 segundos em condições normais de utilização.
+- As operações de submissão de dados devem ser concluídas em menos de 2 segundos.
+- As informações apresentadas em tempo real devem ser atualizadas em menos de 5 segundos, sem o utilizador ter de recarregar a página.
 
-### 1.2.2. Rastreabilidade e Registo de Auditoria
+### 1.2.2. Capacidade e Escalabilidade
 
-**Restrição:** As alterações relevantes aos resultados devem ser rastreáveis.
+**Restrição:** O sistema deve suportar o volume de utilizadores previsto para o evento.
 
-- As alterações aos resultados devem ficar registadas.
-- O registo deve identificar, quando aplicável, o valor anterior, o novo valor, o autor da alteração, a data/hora e a respetiva justificação.
-- O histórico de alterações não deve poder ser alterado pelos participantes.
-- O acesso ao histórico deve estar limitado aos utilizadores da organização com permissões adequadas.
+- O sistema deve suportar pelo menos um número acima de 5000 utilizadores registados, garantindo margem acima das 5000 inscrições previstas.
+- O sistema deve suportar grandes fluxos utilizadores em simultâneo sem degradação significativa do desempenho.
+- A infraestrutura deve permitir aumentar a capacidade nos períodos de maior utilização (abertura das inscrições e dias do evento).
 
-### 1.2.3. Alteração de Resultados
+### 1.2.3. Space Requirements (Armazenamento)
 
-**Restrição:** A alteração de resultados deve estar condicionada às regras de gestão dos torneios.
+**Restrição:** O sistema deve ter capacidade de armazenamento suficiente para os dados do evento.
 
-- Os participantes não podem registar ou alterar resultados.
-- O registo e alteração de resultados deve estar limitado aos responsáveis autorizados.
-- Quando uma alteração de resultado afetar fases ou classificações posteriores, o sistema deve atualizar as informações afetadas.
+- A base de dados deve suportar os dados de todos os utilizadores, inscrições, torneios e resultados do evento.
+- O sistema deve suportar o armazenamento dos ficheiros enviados pelos utilizadores (ex.: provas em denúncias), com um tamanho máximo definido por ficheiro.
 
 ---
 
-## 1.3. Security Requirements (Segurança)
+## 1.3. Dependability Requirements (Fiabilidade)
 
-### 1.3.1. Controlo de Acessos Baseado em Papéis
+### 1.3.1. Disponibilidade
 
-**Restrição:** Cada utilizador apenas pode aceder às funcionalidades correspondentes ao seu papel e permissões.
+**Restrição:** O sistema deve estar disponível sempre que for necessário.
 
-- O sistema deve distinguir entre Visitante, Participante UE, Participante Externo e utilizadores da organização.
-- Cada utilizador apenas pode executar operações para as quais possui autorização.
-- As funcionalidades administrativas devem estar reservadas aos utilizadores da organização com as permissões adequadas.
-- A alteração de permissões deve estar limitada aos utilizadores autorizados.
-- O sistema deve impedir o acesso a funcionalidades que não estejam incluídas nas permissões do utilizador.
+- Durante os dias do evento, o sistema deve estar disponível sempre.
+- Durante o período de inscrições, o sistema deve estar disponível 24 horas por dia.
+- As manutenções planeadas só podem ser feitas fora do período do evento e com aviso prévio aos utilizadores.
 
-### 1.3.2. Privacidade dos Dados
+### 1.3.2. Recuperação de Falhas
 
-**Restrição:** Os participantes não podem aceder aos dados privados de outros utilizadores.
+**Restrição:** O sistema não deve perder dados em caso de falha.
 
-- Um participante pode consultar os seus próprios dados.
-- Um participante não pode consultar ou alterar os dados privados de outros participantes.
-- Os utilizadores da organização apenas devem aceder aos dados necessários às funções que lhes foram atribuídas.
-- O acesso à informação deve respeitar o papel e as permissões atribuídas ao utilizador.
+- Devem ser feitas cópias de segurança diárias e, durante o evento, de hora a hora.
+- Em caso de falha, o sistema deve voltar a funcionar em menos de 1 hora.
+- Nenhuma operação confirmada ao utilizador pode ser perdida em caso de falha.
+
+### 1.3.3. Consistência dos Dados
+
+**Restrição:** Os dados do sistema devem manter-se sempre consistentes.
+
+- Operações realizadas em simultâneo por vários utilizadores não podem deixar os dados num estado inconsistente.
+- Uma operação que falhe a meio não pode deixar dados parcialmente gravados.
+
+---
+
+## 1.4. Security Requirements (Segurança)
+
+### 1.4.1. Autenticação
+
+**Restrição:** Apenas utilizadores autenticados podem aceder às áreas não públicas do sistema.
+
+- Todas as operações, exceto as de consulta pública, exigem autenticação.
+- As palavras-passe devem ser guardadas de forma cifrada (hash) e nunca em texto simples.
+- A sessão deve terminar automaticamente após 30 minutos de inatividade.
+- O sistema deve bloquear temporariamente uma conta após várias tentativas de login falhadas.
+
+### 1.4.2. Controlo de Acessos
+
+**Restrição:** Cada utilizador apenas pode executar as operações correspondentes ao seu papel e permissões.
+
+- As permissões devem ser atribuídas de acordo com o papel do utilizador, conforme a [[Lista de Utilizadores]].
+- As permissões devem ser verificadas no servidor, e não apenas na interface.
+- Um utilizador não pode consultar nem alterar os dados privados de outros utilizadores.
+- A alteração de permissões deve ser realizada apenas por utilizadores autorizados.
+
+### 1.4.3. Comunicação Segura
+
+**Restrição:** Toda a informação trocada com o sistema deve estar protegida.
+
+- Toda a comunicação entre os utilizadores e o sistema deve ser feita por ligação segura (HTTPS).
+- O sistema deve estar protegido contra os ataques mais comuns a aplicações web (ex.: injeção de SQL, XSS), seguindo as recomendações do OWASP Top 10.
+
+### 1.4.4. Auditoria
+
+**Restrição:** As operações relevantes realizadas no sistema devem ser rastreáveis.
+
+- Todas as operações de criação, alteração e eliminação de dados feitas por utilizadores da organização devem ficar registadas (quem, o quê, quando).
+- Os registos de auditoria não podem ser alterados nem apagados.
 
 ---
 
 # 2. Organizational Requirements (Requisitos Organizacionais)
 
-Restrições resultantes das políticas, procedimentos, funções e condições operacionais da organização responsável pela LAN Party.
+Restrições resultantes das políticas, procedimentos e condições da organização responsável pela LAN Party.
 
-## 2.1. Operational Requirements (Operacionais)
+## 2.1. Environmental Requirements (Ambiente)
 
-### 2.1.1. Gestão de Pagamentos
+**Restrição:** O sistema deve funcionar nas condições do local do evento.
 
-**Restrição:** Os pagamentos associados às inscrições de participantes externos devem ser tratados de acordo com o mecanismo de pagamento definido para o sistema.
+- No local, a rede é partilhada por milhares de dispositivos, por isso o sistema deve funcionar com largura de banda reduzida (páginas leves e otimizadas).
+- O sistema deve funcionar em diferentes dispositivos: computadores, tablets e telemóveis.
 
-- O sistema deve permitir o tratamento dos pagamentos associados às inscrições de Participantes Externos.
-- A inscrição de um Participante Externo deve ficar associada ao respetivo estado de pagamento.
-- A confirmação do pagamento deve ser considerada no processo de confirmação da inscrição.
-- Os participantes não podem gerir pagamentos ou reembolsos de outros participantes.
-- A gestão de pagamentos deve estar limitada aos responsáveis autorizados.
+## 2.2. Operational Requirements (Operacionais)
 
-### 2.1.2. Validação de Participantes UE
+**Restrição:** O sistema deve poder ser operado pelos membros do NEEI.
 
-**Restrição:** Os Participantes UE devem ser identificados de acordo com as regras definidas para este tipo de utilizador.
+- A gestão do sistema deve ser feita através da interface, sem necessidade de acesso direto à base de dados ou ao servidor.
+- O sistema deve ser operado por voluntários do NEEI sem formação técnica específica.
+- Deve existir um manual de utilização para cada tipo de utilizador da organização.
 
-- O sistema deve distinguir Participantes UE de Participantes Externos.
-- A identificação do Participante UE deve utilizar os dados associados à sua conta.
-- Quando aplicável, a identificação deve considerar o email institucional da Universidade de Évora.
+## 2.3. Development Requirements (Desenvolvimento)
 
-### 2.1.3. Operações de Check-in
+**Restrição:** O desenvolvimento do sistema deve respeitar as condições definidas pelo cliente.
 
-**Restrição:** As operações de receção e check-in devem ser suportadas pelo sistema de forma adequada ao contexto do evento.
-
-- O sistema deve permitir a realização das operações necessárias ao check-in.
-- A interface utilizada no check-in deve ser adequada aos dispositivos disponibilizados pela organização.
-- Quando definido nas funcionalidades do projeto, o sistema deve permitir a utilização de mecanismos como códigos QR para facilitar o processo de check-in.
-
-### 2.1.4. Verificações Externas
-
-**Restrição:** Algumas operações do evento podem depender de verificações realizadas fora do sistema.
-
-- O sistema deve permitir registar o resultado de verificações externas quando estas forem necessárias.
-- O estado de um participante ou de uma inscrição pode depender de uma validação realizada pela organização.
-- Quando existirem mecanismos externos de verificação, o sistema deve permitir refletir o respetivo resultado.
-
-### 2.1.5. Atualização de Resultados
-
-**Restrição:** As alterações aos resultados devem refletir-se nas informações dependentes do torneio.
-
-- Uma alteração de resultado deve atualizar as classificações afetadas.
-- Quando aplicável, as fases seguintes do torneio devem ser atualizadas.
-- O sistema deve manter a consistência entre resultados, classificações e fases dos torneios.
-
----
-
-## 2.2. Organizational Roles and Permissions
-
-**Restrição:** As operações administrativas devem ser distribuídas de acordo com as funções definidas pela organização.
-
-- A organização deve possuir diferentes funções e níveis de permissões.
-- A gestão de utilizadores deve estar limitada aos responsáveis autorizados.
-- A gestão de permissões deve estar limitada aos responsáveis autorizados.
-- A gestão de torneios deve estar limitada aos responsáveis autorizados.
-- A gestão de pagamentos deve estar limitada aos responsáveis autorizados.
-- A gestão de resultados deve estar limitada aos responsáveis autorizados.
-- A configuração e supervisão do evento deve estar limitada aos responsáveis autorizados.
+- O sistema deve ser uma aplicação web, sem necessidade de instalação pelo utilizador.
+- O sistema deve ser compatível com as versões recentes dos principais browsers (Chrome, Firefox, Safari e Edge).
+- A interface deve adaptar-se a ecrãs de diferentes tamanhos (design responsivo).
+- O sistema deve ser desenvolvido com tecnologias que permitam a sua manutenção futura pelo NEEI.
+- O código-fonte e a documentação devem ser mantidos no repositório GitHub do projeto e entregues ao NEEI.
+- O sistema deve estar em funcionamento antes da abertura das inscrições, numa data a acordar com o cliente.
+- O desenvolvimento e o alojamento devem respeitar o orçamento acordado com o NEEI.
 
 ---
 
 # 3. External Requirements (Requisitos Externos)
 
-Restrições resultantes de fatores externos ao sistema, nomeadamente requisitos legais, regulamentares e éticos.
+Restrições resultantes de fatores externos ao sistema, nomeadamente legais, regulamentares e éticos.
 
-## 3.1. Regulatory Requirements (Requisitos Regulamentares)
+## 3.1. Regulatory Requirements (Regulamentares)
 
-### 3.1.1. Pagamentos
+**Restrição:** O sistema deve respeitar as normas aplicáveis aos serviços externos que utiliza.
 
-**Restrição:** Os pagamentos devem respeitar as regras e condições aplicáveis ao mecanismo de pagamento utilizado.
+- Os pagamentos devem ser processados por um prestador de pagamentos externo e certificado.
+- O sistema não pode processar nem guardar dados de cartões bancários (norma PCI DSS).
 
-- O sistema deve utilizar o mecanismo de pagamento definido para o projeto.
-- O sistema não deve expor desnecessariamente informação financeira dos participantes.
-- Os dados relativos aos pagamentos devem apenas estar acessíveis aos utilizadores autorizados.
+## 3.2. Ethical Requirements (Éticos)
 
-### 3.1.2. Proteção de Dados
+**Restrição:** O sistema deve tratar todos os utilizadores de forma justa e transparente.
 
-**Restrição:** O tratamento dos dados dos utilizadores deve respeitar a legislação aplicável.
+- A informação apresentada publicamente deve limitar-se ao necessário (ex.: nickname e resultados), sem expor dados pessoais.
+- Todos os utilizadores do mesmo tipo devem ser tratados de forma igual pelo sistema.
+- As regras do evento e a forma como os dados são utilizados devem estar acessíveis a todos os utilizadores.
 
-- Os dados pessoais devem ser tratados de acordo com a legislação aplicável.
-- O acesso aos dados deve ser limitado às funções que necessitam dessa informação.
-- Os participantes não devem ter acesso aos dados privados de outros utilizadores.
+## 3.3. Legislative Requirements (Legislativos)
 
----
+### 3.3.1. Proteção de Dados (RGPD)
 
-## 3.2. Ethical Requirements (Requisitos Éticos)
+**Restrição:** O tratamento dos dados pessoais deve cumprir o Regulamento Geral sobre a Proteção de Dados.
 
-### 3.2.1. Fair Play e Integridade
+- O utilizador deve dar consentimento explícito para o tratamento dos seus dados pessoais.
+- Só devem ser recolhidos os dados pessoais estritamente necessários.
+- O utilizador deve poder consultar, corrigir e pedir a eliminação dos seus dados.
+- Os dados pessoais devem ser eliminados ou anonimizados após um prazo definido depois do fim do evento.
+- Os dados devem ser alojados em servidores localizados na União Europeia.
+- O registo de utilizadores menores de idade deve respeitar a legislação portuguesa sobre o consentimento dos encarregados de educação.
 
-**Restrição:** O sistema deve apoiar o cumprimento das regras e garantir a integridade da participação nos torneios.
+### 3.3.2. Legislação Fiscal
 
-- Apenas participantes elegíveis podem participar nos torneios.
-- Um participante sujeito a uma restrição ou sanção definida pela organização não deve poder realizar operações que estejam impedidas durante o período dessa restrição.
-- As decisões relacionadas com resultados e sanções devem ficar devidamente registadas quando previsto pelas funcionalidades do sistema.
-- Uma desclassificação ou alteração de resultado deve refletir-se nas classificações e fases do torneio afetadas.
+**Restrição:** Os pagamentos devem cumprir a legislação fiscal portuguesa.
 
----
-
-# 4. Princípio Geral de Permissões
-
-**Restrição:** Cada utilizador apenas pode executar as operações correspondentes ao papel e às permissões que lhe foram atribuídas.
-
-- As permissões devem ser atribuídas de acordo com o papel do utilizador.
-- Um utilizador não pode executar operações que não estejam incluídas nas suas permissões.
-- A alteração das permissões deve ser realizada apenas por utilizadores autorizados.
-- As funcionalidades administrativas não devem estar disponíveis aos participantes.
-- As operações sobre utilizadores, pagamentos, torneios e resultados devem respeitar as permissões definidas para cada função.
+- Os comprovativos de pagamento devem ser emitidos de acordo com a legislação fiscal portuguesa.
