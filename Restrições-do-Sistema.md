@@ -10,7 +10,7 @@ As restrições são organizadas de acordo com a seguinte taxonomia de Requisito
 - **External Requirements (Requisitos Externos)**
 
 
-<img width="938" height="595" alt="mds" src="https://github.com/user-attachments/assets/47435948-9546-4eb7-a1ab-4091ee55906d" />
+<img width="938" height="595" alt="Classificação dos Requisitos Não Funcionais" src="https://github.com/user-attachments/assets/47435948-9546-4eb7-a1ab-4091ee55906d" />
 
 # 1. Product Requirements (Requisitos de Produto)
 
